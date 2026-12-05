@@ -150,6 +150,6 @@ The notebooks were written for **Google Colab** with a GPU runtime.
 2. The SAM 2 notebook installs SAM 2 from GitHub and downloads the `sam2_hiera_tiny.pt` checkpoint.
 3. Run all cells. Results are written to `results/` and zipped for download.
 
-Trained model weights (90–170 MB each) are not included in this repository. The U-Net/DeepLabV3+ notebook is large because it keeps its output figures. If GitHub's preview doesn't load, open it in Colab or [nbviewer](https://nbviewer.org/github/radhikasonthalia/PascalVOC-Semantic-Segmentation/blob/main/notebooks/01_UNet_and_DeepLabV3plus.ipynb).
+Trained model weights (90–170 MB each) are not included in this repository. Output figures inside the notebooks were saved at reduced resolution to keep them viewable on GitHub. Full-resolution versions are in `results/`.
 
 To run locally instead: `pip install -r requirements.txt`.
