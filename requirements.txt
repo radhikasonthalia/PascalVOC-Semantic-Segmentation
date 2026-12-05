@@ -1,0 +1,14 @@
+# Developed on Google Colab (Python 3.12, GPU runtime)
+numpy
+pandas
+matplotlib
+scipy
+tqdm
+torch
+torchvision
+torchmetrics
+segmentation-models-pytorch
+albumentations
+kagglehub
+# SAM 2 (notebook 02 only)
+git+https://github.com/facebookresearch/sam2.git

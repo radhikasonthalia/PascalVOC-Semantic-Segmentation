@@ -1,0 +1,14 @@
+# Data and trained weights are not tracked
+*.zip
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+data/
+caltech-101/
+VOCdevkit/
+results.zip
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
