@@ -2,7 +2,7 @@
 
 A comparison of three segmentation architectures on 21-class **Pascal VOC 2007** semantic segmentation, all trained on just ~200 images: a classic encoder–decoder (**U-Net**), a multi-scale context model (**DeepLabV3+**), and Meta's foundation model (**SAM 2**) with a custom segmentation head. It includes ablations on encoder depth and data augmentation, and per-class failure analysis.
 
-**Author:** Radhika Sonthalia
+**Author:** Radhika Sonthalia  
 **Context:** Mini Project 2, graduate computer vision coursework at Harvard (Fall 2025). All experiments run in Google Colab.
 
 ---
