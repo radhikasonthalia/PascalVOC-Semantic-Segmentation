@@ -5,6 +5,8 @@ A comparison of three segmentation architectures on 21-class **Pascal VOC 2007**
 **Author:** Radhika Sonthalia  
 **Context:** Mini Project 2, graduate computer vision coursework at Harvard (Fall 2025). All experiments run in Google Colab.
 
+📄 **[Read the full report (PDF)](report/Report_PascalVOC_Semantic_Segmentation.pdf)**
+
 ---
 
 ## Highlights
